@@ -1,16 +1,35 @@
-## Hi there 👋
+Olá 👋 Eu sou Italo
 
-<!--
-**ItaloJSP/ItaloJSP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Full Stack em aprendizado constante
+🚀 Focado em criar aplicações web modernas e funcionais
+📚 Estudando desenvolvimento backend, frontend e arquitetura de sistemas
+🎯 Objetivo: trabalhar profissionalmente com desenvolvimento de software
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Tecnologias que utilizo
+Frontend
+HTML
+CSS
+JavaScript
+TypeScript
+React
+Next.js
+TailwindCSS
+Backend
+Node.js
+Express
+PHP
+Sequelize
+Banco de Dados
+PostgreSQL
+MySQL
+Ferramentas
+Git
+GitHub
+VS Code
+Postman
+📌 Atualmente estudando
+Python
+Arquitetura de software
+APIs REST
+Deploy e cloud
+Boas práticas de desenvolvimento
