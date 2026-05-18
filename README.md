@@ -5,6 +5,8 @@ Olá 👋 Eu sou Italo
 📚 Estudando desenvolvimento backend, frontend e arquitetura de sistemas
 🎯 Objetivo: trabalhar profissionalmente com desenvolvimento de software
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=dark)
+
 🚀 Tecnologias que utilizo
 Frontend
 HTML
